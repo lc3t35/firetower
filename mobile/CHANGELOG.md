@@ -1,5 +1,77 @@
 # Changelog
 
+## [0.30.0](https://github.com/lc3t35/firetower/compare/mobile-v0.29.0...mobile-v0.30.0) (2026-12-05)
+
+
+### Features
+
+* a project can be filed in a directory, and its workspaces go with it ([f081c27](https://github.com/lc3t35/firetower/commit/f081c2732d8ff4dbdf6ce663c275d8637e2c9f7a))
+* a project shows the artifacts its workspaces made ([7361e35](https://github.com/lc3t35/firetower/commit/7361e35bd998c44e6072836a6c8c9a1df63eb365))
+* add your own plugin — drop a folder, or paste an address ([0490a10](https://github.com/lc3t35/firetower/commit/0490a10585aba9574f483f68521b2f884eeada5e))
+* an agent can ask for a deletion, and cannot perform one ([33a1e96](https://github.com/lc3t35/firetower/commit/33a1e9613cf7f2d74380e19dc2e45a78ecd6c87b))
+* **clients:** the sign-in code is eight boxes, and a paste fills them ([94e9f81](https://github.com/lc3t35/firetower/commit/94e9f818b59b280435daab676fa0e6063f4884f5))
+* **clients:** the sign-in code step, in the browser and on the phone ([04adaca](https://github.com/lc3t35/firetower/commit/04adaca2bbfec671157b504378f9b1445a8a4262))
+* **clients:** the sign-in code step, in the browser and on the phone ([d029069](https://github.com/lc3t35/firetower/commit/d0290692c258f2a63292bb675c2ee66d4f868a34)), closes [#640](https://github.com/lc3t35/firetower/issues/640)
+* **connectors:** Google Workspace, end to end ([5c39e4e](https://github.com/lc3t35/firetower/commit/5c39e4eb6600325bcd0e59cd3a8cf88d0019949e))
+* **connectors:** supply an OAuth application for a server that registers none ([4b55238](https://github.com/lc3t35/firetower/commit/4b552389f1a6f62ac958e71570ea6404e3083052))
+* **desktop:** a window follows a switch made on the same sign-in ([6c8f524](https://github.com/lc3t35/firetower/commit/6c8f524277b97b337d9c18d7fcd3d5a630c10d10))
+* **desktop:** change your own email on the Account page in a browser ([0d785e2](https://github.com/lc3t35/firetower/commit/0d785e23e27f794bdfb5a49c4721f60156fa86ac))
+* **desktop:** switch organisation from the rail, and give the installation an identity of its own ([9357b92](https://github.com/lc3t35/firetower/commit/9357b92570353923119c0d64f1451396c131dfb0))
+* **desktop:** switch organisation, from the rail and from the phone's header ([6b17062](https://github.com/lc3t35/firetower/commit/6b17062533a9ae07ce3f794dd9bd8f2d69909477))
+* **library:** a connected server says so and can be acted on, and the composer list is capped ([b42ce17](https://github.com/lc3t35/firetower/commit/b42ce17f02dd898f3cd4e31559984e3a01859f27))
+* **library:** a name for people, a page for browsing, and one button everywhere ([2bbb145](https://github.com/lc3t35/firetower/commit/2bbb14511d2268ef377c31e030d444adf8cea5fe))
+* **library:** list the things, not the folders they arrived in ([b11c2ab](https://github.com/lc3t35/firetower/commit/b11c2ab42c69b6ff874832c50cea4f3f830eb3fc))
+* **library:** the form opens where Connect was pressed ([889e659](https://github.com/lc3t35/firetower/commit/889e659a69f6bf8380ad0b4877bcc532c64d704e))
+* **marketplace:** read a repository of plugins, and take a pinned copy ([67dc4ba](https://github.com/lc3t35/firetower/commit/67dc4baaa804816a5dbaabb2f5926638bc8ca405))
+* **mobile:** the phone says when a membership has ended ([4b178f3](https://github.com/lc3t35/firetower/commit/4b178f3a28fa2a2a8643bc9ee7435faeab9797eb))
+* **plugins:** open one and read what is in it, and quieten the row ([d0f562b](https://github.com/lc3t35/firetower/commit/d0f562b7070bf3b338e1458085ea4e5d995d00d8))
+* projects — group workspaces without touching who can reach them ([30ae282](https://github.com/lc3t35/firetower/commit/30ae2828b54ec46b5d1916d29a5c618c6ab94abe))
+* projects, and the list page that makes one ([2cf5a75](https://github.com/lc3t35/firetower/commit/2cf5a75675998e1db2b54dc1061dcf121b04238e))
+* **projects:** a project shows the artifacts its workspaces made ([4c0987b](https://github.com/lc3t35/firetower/commit/4c0987b78f8fb4a6dfd1a31bafe63cecbd68d9c5))
+* **server:** /auth/me says what you are in each organisation ([fc5834d](https://github.com/lc3t35/firetower/commit/fc5834de2032a9955310b51d310b42c58ddce8a1))
+* **server:** a bundle says whether it is a skill or a plugin, and a connector says how to authorize ([dbc5c1d](https://github.com/lc3t35/firetower/commit/dbc5c1db6985e683218318af100b106e174bb804))
+* **server:** a deployment chooses its ways in, and a code proves an address ([66dc9b1](https://github.com/lc3t35/firetower/commit/66dc9b13cf8bda5d1498d044501d5d4dc8b57956))
+* **server:** a deployment chooses its ways in, and a code proves an address ([7678598](https://github.com/lc3t35/firetower/commit/76785984ddccea9437fad67de27551b6e4668f52))
+* **server:** a mail layer, where no mail configured is a state ([#626](https://github.com/lc3t35/firetower/issues/626)) ([00c6395](https://github.com/lc3t35/firetower/commit/00c639569a5385af9c272e63e81fe441a58e1582))
+* **server:** a project can be made in a directory ([30c4638](https://github.com/lc3t35/firetower/commit/30c4638b202870438b5d1f05c9d622916fe79f37))
+* **server:** a request acts in the organisation its session is looking at (M3a) ([#637](https://github.com/lc3t35/firetower/issues/637)) ([346d164](https://github.com/lc3t35/firetower/commit/346d1647d0f196bbde576c906a1668b4e62ad344))
+* **server:** connect a connector in a browser, as yourself ([2a7d64c](https://github.com/lc3t35/firetower/commit/2a7d64cd0b13b7c7db311abaf98a80f77b9b7322))
+* **server:** sign in as a person, and pick an organisation (M2) ([#631](https://github.com/lc3t35/firetower/issues/631)) ([565363e](https://github.com/lc3t35/firetower/commit/565363e2e7c6002b1b5f9c96ddfae92e4d757ea7))
+* **server:** the deployment screen can tell two builds apart ([bbcdb0d](https://github.com/lc3t35/firetower/commit/bbcdb0d2cb1d228723272e62ade2740863168b76))
+* **server:** the deployment screen can tell two builds apart ([d7a48ba](https://github.com/lc3t35/firetower/commit/d7a48ba60ed56e5a2fb02855d0cefd52b8e9ceae))
+* **server:** the installation has an identity of its own ([bc099c7](https://github.com/lc3t35/firetower/commit/bc099c7eb6fb7088d62a5c2a1879cc51de1cc552))
+* Skills & MCP — a marketplace of 79 servers, and the three levels that scope them ([ce20123](https://github.com/lc3t35/firetower/commit/ce20123a0322b694474d4c6bd941e617c7eba459))
+* **skills:** a contract is not a capability, and has no switch ([eb353b2](https://github.com/lc3t35/firetower/commit/eb353b26f56813259ad5b9e66e394b69e2d5dec1))
+* **skills:** skill-creator is a contract too, and each one says why ([a1eae76](https://github.com/lc3t35/firetower/commit/a1eae76b8975db7999fc45af2daee5ee9b8c7319))
+* **teams:** a position adds skills and servers, for one team only ([7400773](https://github.com/lc3t35/firetower/commit/7400773743a708411ca9b900db3b17dc6074dff2))
+* the screens that put workspaces in projects ([6e9ffe4](https://github.com/lc3t35/firetower/commit/6e9ffe45d879b279f3f6a0c31662d57f67e86c91))
+* the sign-in code is eight boxes, and a pasted code is the code ([bb6a102](https://github.com/lc3t35/firetower/commit/bb6a102c2d3de9ec7ea3c5a3bbf23043dc824d89))
+* the switch moves to the composer, and a server that cannot connect says so ([1bc7a8e](https://github.com/lc3t35/firetower/commit/1bc7a8e114a2caf15cf2a6079fd336a933a0d76e))
+* workspaces that name themselves ([1b2f7f2](https://github.com/lc3t35/firetower/commit/1b2f7f28f392acb7761b2e9b314451f8977299ab))
+* workspaces that name themselves ([960480f](https://github.com/lc3t35/firetower/commit/960480f2b0cc77e1847fbcf31bd20a2e9a5c7c37))
+
+
+### Bug Fixes
+
+* **ci:** a squashed pull request must still say what it changes ([4fdd63e](https://github.com/lc3t35/firetower/commit/4fdd63e5a5006731426e96602548e7cad72d33e2))
+* **clients:** the port test reads a file the same way on every platform ([6ff5741](https://github.com/lc3t35/firetower/commit/6ff5741e6cd25fa45abb965920d9ee4fb7f468c7))
+* **composer:** the one list people open every time was still showing slugs ([026766f](https://github.com/lc3t35/firetower/commit/026766f5c2c1b9f9d4828eeed29f0ab801744422))
+* **connectors:** find a brand's mark one label up, and accept a typed name ([4aaa5f7](https://github.com/lc3t35/firetower/commit/4aaa5f7083788a5a1f66b04fd2c6df0101311939))
+* **desktop:** the switcher's menu carries the name it was given ([1a008b0](https://github.com/lc3t35/firetower/commit/1a008b0c9aaa463395745c3e1f5729c553268267))
+* **library:** one press, named for the point of it, reporting in place ([3cce66b](https://github.com/lc3t35/firetower/commit/3cce66b90664e805c14e92b346aa71707f28c0ac))
+* **library:** the dead click, the silent overwrite, and one credential per server ([1f45ace](https://github.com/lc3t35/firetower/commit/1f45ace4ee21e2ddc511e7ecd5354290ce6d8e4e))
+* **mobile:** a full window is not a spent account ([7e94592](https://github.com/lc3t35/firetower/commit/7e9459259b880c83a1304cf4bf2d30614ad09d31))
+* **mobile:** say nothing is left, rather than that a limit was reached ([e0fdcc7](https://github.com/lc3t35/firetower/commit/e0fdcc7d4c57403b36c8aa215bdd5206b9309d32))
+* **mobile:** the switcher's reachability is its own read's ([0717c9b](https://github.com/lc3t35/firetower/commit/0717c9b193384803e2e1be1128e9a1ec4d0dec86))
+* **server:** say what is measured, and what the exception actually does ([3a91339](https://github.com/lc3t35/firetower/commit/3a91339d16a4596c9e13cf937f3b8932206fcd59))
+* the deletion question belongs in the conversation, and it is one question ([694f1fe](https://github.com/lc3t35/firetower/commit/694f1fe7c81448c8920b0b6d326e364356271e10))
+
+
+### Performance Improvements
+
+* **desktop:** the switcher's context value does not change every render ([e23559d](https://github.com/lc3t35/firetower/commit/e23559d163b876bda845ae4e7aba281c6eac2768))
+* **library:** the form goes up first, and the zipball is not fetched twice ([cf20976](https://github.com/lc3t35/firetower/commit/cf20976435eabe7ef3dada68fe4f8b651fd5a18e))
+
 ## [0.29.0](https://github.com/firetower-cloud/firetower/compare/mobile-v0.28.0...mobile-v0.29.0) (2026-12-05)
 
 
